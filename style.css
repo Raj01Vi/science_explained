@@ -1,0 +1,13 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #dff6ff;
+}
+
+h1{
+    font-size: 3rem;
+}
