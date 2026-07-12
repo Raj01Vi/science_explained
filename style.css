@@ -1,13 +1,55 @@
-body{
+* {
     margin:0;
-    font-family: Arial, Helvetica, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background: #dff6ff;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+section{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 h1{
     font-size: 3rem;
+}
+#hero{
+    background: lightblue;
+}
+
+#red{
+    background: lightcoral;
+}
+
+#orange{
+    background: peachpuff;
+}
+
+#yellow{
+    background: khaki;
+}
+
+#green{
+    background: lightgreen;
+}
+
+#blue{
+    background: lightskyblue;
+}
+
+#indigo{
+    background: mediumpurple;
+}
+
+#violet{
+    background: plum;
+}
+
+#favorite{
+    background: whitesmoke;
 }
